@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+requests
+openai
+PyPDF2
+sentence-transformers
+faiss-cpu
+# Optional: chromadb, pinecone-client, langchain
+# chromadb
+# pinecone-client
+# langchain

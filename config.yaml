@@ -1,0 +1,9 @@
+# Simple configuration for the RAG agent
+model:
+  openai_model: "gpt-4o-mini"  # replace with preferred model
+  temperature: 0.0
+embedding:
+  model: "sentence-transformers/all-mpnet-base-v2"
+vector_store:
+  type: "faiss"
+  path: "./vector_store/faiss.index"
